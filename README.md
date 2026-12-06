@@ -5,6 +5,8 @@ Chicago · Warsaw
 
 [disit.tech](https://www.disit.tech) · [Work](https://www.disit.tech/work) · [Contact](https://www.disit.tech/contact-us)
 
+<a href="https://t.me/disit_tech"><img src="https://img.shields.io/badge/Chat_with_us-Telegram-fd5f56?style=for-the-badge&logo=telegram&logoColor=white" alt="Chat with us on Telegram"></a>
+
 #### Selected work
 
 - [**viral-scout**](https://github.com/disit-tech/viral-scout): finds the videos taking off in a niche on Shorts, Reels and TikTok. [Demo](https://viral-scout-demo.vercel.app)
